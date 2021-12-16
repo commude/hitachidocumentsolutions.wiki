@@ -1,41 +1,57 @@
-# Welcome
+# TEST SITE
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+## user portal
 
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ git clone https://commude_director@bitbucket.org/commude_director/hitachidocumentsolutions.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
+* URL：https://portal.secure.ne.jp/loginform/
+* ID：R10019650927
+* PW：Lz2BiGF854
+* web server：ai121.secure.ne.jp
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+* test site URL：http://ai121pjl0r.smartrelease.jp/
+* ID:
+* PW:
 
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+## FTP
+
+* host:150.60.159.148
+* user:ai121pjl0r_hitachid
+* PW:xiaw6ZYX
+
+## database
+
+* PhpMyAdmin:https://ai121.secure.ne.jp/public/database/phpMyAdmin56/index.php
+* DB name:ai121pjl0r
+* user name：ai121pjl0r_hitachid
+* PW：UNK6R4cs
 
 
-Have fun!
+
+# LIVE SITE
+
+## user portal
+
+* URL：
+* ID：
+* PW：
+* web server：
+
+
+* live site URL：
+* ID:
+* PW:
+
+
+## FTP
+
+* host:
+* user:
+* PW:
+
+## database
+
+* PhpMyAdmin:
+* DB name:
+* user name：
+* PW：
